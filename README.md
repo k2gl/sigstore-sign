@@ -125,5 +125,9 @@ Everything thrown implements `K2gl\SigstoreSign\Exception\SigstoreSignException`
 `SigningException` (the signing flow), `TimestampException` (the timestamp authority), and
 `FulcioException` (the OIDC credential or the Fulcio certificate step).
 
+## Further reading
+
+- [Publishing an artifact and its Sigstore bundle](docs/publishing-signed-artifacts.md)
+
 ## Pull requests are always welcome
 [Collaborate with pull requests](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request)
